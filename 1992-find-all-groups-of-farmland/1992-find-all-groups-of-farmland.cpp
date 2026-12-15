@@ -4,17 +4,25 @@ public:
     vector<vector<int>>ans;
     vector<vector<int>> directions = {{0,1}, {0,-1}, {1,0}, {-1,0}};
 
-    void DFS(vector<vector<int>>&land, int i, int j, int &r2, int &c2){
+    void BFS(vector<vector<int>>&land, int i, int j, int &r2, int &c2){
         land[i][j] = 0;  // visited
-        r2 = max(i, r2);
-        c2 = max(j, c2);
+        queue<pair<int,int>>q;  // (r,c)
+        q.push({i,j});
 
-        for(auto &d:directions){
-            int i_ = i+d[0];
-            int j_ = j+d[1];
+        while(!q.empty()){
+            pair<int,int>p = q.front();
+            q.pop();
+
+            r2 = max(r2, p.first);
+            c2 = max(c2, p.second);
+
+            for(auto &d:directions){
+            int i_ = p.first+d[0];
+            int j_ = p.second+d[1];
             if(i_>=0 and i_<m and j_>=0 and j_<n and land[i_][j_]==1){
-                DFS(land, i_, j_, r2, c2);
+                BFS(land, i_, j_, r2, c2);
             }
+        }
         }
     }
 
@@ -28,7 +36,7 @@ public:
                     int c1 = j;
                     int r2 = -1;
                     int c2 = -1;
-                    DFS(land, i, j, r2, c2);  // it will return just a group of '1'
+                    BFS(land, i, j, r2, c2);
                     ans.push_back({r1, c1, r2, c2});
                 }
             }
