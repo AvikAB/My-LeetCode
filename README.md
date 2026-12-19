@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [1872-stone-game-viii](https://github.com/AvikAB/My-LeetCode/tree/master/1872-stone-game-viii) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AvikAB/My-LeetCode/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1917-maximum-average-pass-ratio](https://github.com/AvikAB/My-LeetCode/tree/master/1917-maximum-average-pass-ratio) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AvikAB/My-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1975-maximum-matrix-sum](https://github.com/AvikAB/My-LeetCode/tree/master/1975-maximum-matrix-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AvikAB/My-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/AvikAB/My-LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [1089-duplicate-zeros](https://github.com/AvikAB/My-LeetCode/tree/master/1089-duplicate-zeros) |
 | [1468-check-if-n-and-its-double-exist](https://github.com/AvikAB/My-LeetCode/tree/master/1468-check-if-n-and-its-double-exist) |
 | [1621-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/AvikAB/My-LeetCode/tree/master/1621-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AvikAB/My-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/AvikAB/My-LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 | [2320-find-all-k-distant-indices-in-an-array](https://github.com/AvikAB/My-LeetCode/tree/master/2320-find-all-k-distant-indices-in-an-array) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/AvikAB/My-LeetCode/tree/master/2392-successful-pairs-of-spells-and-potions) |
@@ -673,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [1844-replace-all-digits-with-characters](https://github.com/AvikAB/My-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/AvikAB/My-LeetCode/tree/master/1927-sum-game) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/AvikAB/My-LeetCode/tree/master/1960-check-if-the-sentence-is-pangram) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AvikAB/My-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1987-substrings-of-size-three-with-distinct-characters](https://github.com/AvikAB/My-LeetCode/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/AvikAB/My-LeetCode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AvikAB/My-LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
