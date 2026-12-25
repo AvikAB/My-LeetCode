@@ -476,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [0492-construct-the-rectangle](https://github.com/AvikAB/My-LeetCode/tree/master/0492-construct-the-rectangle) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AvikAB/My-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/AvikAB/My-LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/AvikAB/My-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/AvikAB/My-LeetCode/tree/master/0679-24-game) |
 | [0728-self-dividing-numbers](https://github.com/AvikAB/My-LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0826-soup-servings](https://github.com/AvikAB/My-LeetCode/tree/master/0826-soup-servings) |
@@ -583,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [0338-counting-bits](https://github.com/AvikAB/My-LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/AvikAB/My-LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/AvikAB/My-LeetCode/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/AvikAB/My-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/AvikAB/My-LeetCode/tree/master/0934-bitwise-ors-of-subarrays) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/AvikAB/My-LeetCode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1386-cinema-seat-allocation](https://github.com/AvikAB/My-LeetCode/tree/master/1386-cinema-seat-allocation) |
@@ -1493,6 +1495,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [0463-island-perimeter](https://github.com/AvikAB/My-LeetCode/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AvikAB/My-LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/AvikAB/My-LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/AvikAB/My-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AvikAB/My-LeetCode/tree/master/0733-flood-fill) |
 | [0744-network-delay-time](https://github.com/AvikAB/My-LeetCode/tree/master/0744-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AvikAB/My-LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -1530,6 +1533,7 @@ A collection of LeetCode questions to ace the coding interview! - Solved by Me!
 | [0417-pacific-atlantic-water-flow](https://github.com/AvikAB/My-LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/AvikAB/My-LeetCode/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AvikAB/My-LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/AvikAB/My-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AvikAB/My-LeetCode/tree/master/0733-flood-fill) |
 | [0744-network-delay-time](https://github.com/AvikAB/My-LeetCode/tree/master/0744-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AvikAB/My-LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
