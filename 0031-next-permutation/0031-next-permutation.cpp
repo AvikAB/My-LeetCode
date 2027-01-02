@@ -1,25 +1,31 @@
 class Solution {
 public:
-    #define ll long long
     void nextPermutation(vector<int>& nums) {
-        ll n = nums.size();
-        ll choosen_idx = -1;
-        for(int i=n-1; i>0; i--){
-            if(nums[i]>nums[i-1]){
-                choosen_idx = i-1;
+        int idx = -1;
+        int n = nums.size();
+        // find the break point, before the idx keep all same
+        for(int i=n-2; i>=0; i--){
+            if(nums[i]<nums[i+1]){
+                idx = i;
                 break;
             }
         }
-        if(choosen_idx!=-1){
-            ll swap_idx = choosen_idx;
-            for(int i=n-1; i>=choosen_idx+1; i--){
-                if(nums[i]>nums[choosen_idx]){
-                    swap_idx = i;
-                    break;
-                }
-            }
-            swap(nums[choosen_idx], nums[swap_idx]);
+
+        // if we don't get any larger val, means no break point, fully descending then reverse the whole
+        if(idx==-1){
+            reverse(nums.begin(), nums.end());
+            return;
         }
-        reverse(nums.begin()+choosen_idx+1, nums.end());
+
+        //find the greater ele which is >nums[idx] & less than other
+        for(int i=n-1; i>idx; i--){
+            if(nums[i]>nums[idx]){
+                swap(nums[i], nums[idx]);
+                break;
+            }
+        }
+
+        // after the swaps keep all remaining as sorted, reverse the suffix
+        reverse(nums.begin()+idx+1, nums.end());
     }
 };
