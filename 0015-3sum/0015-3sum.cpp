@@ -1,31 +1,30 @@
 class Solution {
 public:
-    vector<vector<int>>ans;
-    void twoSum(vector<int>&nums, int target, int i, int j){
-        while(i<j){
-            if(nums[i]+nums[j]>target) j--;
-            else if(nums[i]+nums[j]<target) i++;
-            else {   // first we will remove the duplicates from nums
-                while(i<j and nums[i]==nums[i+1]) i++;
-                while(i<j and nums[j]==nums[j-1]) j--;
-                ans.push_back({-target, nums[i], nums[j]});
-                i++, j--;
+    vector<vector<int>> threeSum(vector<int>& nums) {
+        vector<vector<int>>res;
+        sort(nums.begin(), nums.end());
+        int n = nums.size();
+        for(int i=0; i<n-2; i++){
+            if(i>0 and nums[i]==nums[i-1]) continue;
+
+            if(nums[i]>0) break;
+            int l = i+1, r = n-1;
+            while(l<r){
+                int sum = nums[i]+nums[l]+nums[r];
+                if(sum<0) l++;
+                else if(sum>0) r--;
+                else {
+                    res.push_back({nums[i], nums[l], nums[r]});
+
+                    // Skip duplicates for left and right
+                    l++;
+                    while(l<r and nums[l]==nums[l-1]) l++;
+
+                    r--;
+                    while(l<r and nums[r]==nums[r+1]) r--;
+                }
             }
         }
-    }
-
-    vector<vector<int>> threeSum(vector<int>& nums) {
-        int n = nums.size();
-        if(n<3) return {};
-        ans.clear();
-        sort(nums.begin(), nums.end());
-        // fixing one element: n1
-        for(int i=0; i<n; i++){
-            if(i>0 and  nums[i]==nums[i-1]) continue;
-            int n1 = nums[i];
-            int target = -n1;
-            twoSum(nums, target, i+1, n-1);  // it will find n2 and n3. i+1 and n-1 is the remaining part of nums after selecting n1 or target
-        }
-        return ans;
+        return res;
     }
 };
